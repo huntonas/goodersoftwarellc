@@ -71,6 +71,15 @@ export const products: Product[] = [
     statusLabel: "On the App Store & Google Play",
     href: "https://tablekin.app/",
   },
+  {
+    name: "CalcWork",
+    blurb:
+      "Calculus practice worked the way you'd do it on paper: one step per line, every line checked, with hints when you stall.",
+    platform: "iPhone & Android",
+    status: "shipped",
+    statusLabel: "On the App Store · Android soon",
+    href: "https://calcwork.app/",
+  },
 ];
 
 const COUNT_WORDS = [
